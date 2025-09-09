@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Birds Portfolio</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: Arial, sans-serif;
+
+    }
+
+    body {
+
+      background: #f0f8ff;
+
+      color: #333;
+
+      line-height: 1.6;
+
+    }
+
+    header {
+
+      background: #4CAF50;
+
+      color: white;
+
+      padding: 20px 0;
+
+      text-align: center;
+
+    }
+
+    header h1 {
+
+      font-size: 2.5rem;
+
+    }
+
+    nav {
+
+      margin-top: 10px;
+
+    }
+
+    nav a {
+
+      color: white;
+
+      margin: 0 15px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    nav a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    section {
+
+      padding: 40px;
+
+      text-align: center;
+
+    }
+
+    #about, #hobbies {
+
+      background: #fff;
+
+      margin: 20px auto;
+
+      border-radius: 10px;
+
+      padding: 30px;
+
+      max-width: 800px;
+
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    }
+
+    h2 {
+
+      color: #4CAF50;
+
+      margin-bottom: 20px;
+
+    }
+
+    .bird-gallery {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+      gap: 15px;
+
+      margin-top: 20px;
+
+    }
+
+    .bird-gallery img {
+
+      width: 100%;
+
+      border-radius: 10px;
+
+      transition: transform 0.3s ease;
+
+    }
+
+    .bird-gallery img:hover {
+
+      transform: scale(1.05);
+
+    }
+
+    footer {
+
+      background: #333;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 15px 0;
+
+      margin-top: 20px;
+
+    }
+
+    /* Button Style */
+
+    .btn {
+
+      display: inline-block;
+
+      margin-top: 20px;
+
+      padding: 10px 20px;
+
+      background: #4CAF50;
+
+      color: white;
+
+      border-radius: 5px;
+
+      text-decoration: none;
+
+      transition: 0.3s;
+
+    }
+
+    .btn:hover {
+
+      background: #45a049;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>My Birds Portfolio</h1>
+
+    <nav>
+
+      <a href="#about">About Me</a>
+
+      <a href="#hobbies">Hobbies</a>
+
+      <a href="#gallery">Gallery</a>
+
+    </nav>
+
+  </header>
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! My name is Sandhiya. I love nature and especially birds. This portfolio is a small collection dedicated to my passion for watching and learning about different bird species.</p>
+
+  </section>
+
+  <section id="hobbies">
+
+    <h2>My Hobbies</h2>
+
+    <p>Some of my favorite hobbies are:</p>
+
+    <ul style="list-style: none; padding: 0;">
+
+      <li>🦜 Bird Watching</li>
+
+      <li>📸 Wildlife Photography</li>
+
+      <li>🎨 Drawing and Painting Birds</li>
+
+      <li>🌿 Nature Walks</li>
+
+    </ul>
+
+  </section>
+
+  <section id="gallery">
+
+    <h2>Birds Gallery</h2>
+
+    <div class="bird-gallery">
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/House_sparrow04.jpg/320px-House_sparrow04.jpg" alt="Sparrow">
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Indian_peafowl_%28male%29.jpg/320px-Indian_peafowl_%28male%29.jpg" alt="Peacock">
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Columba_livia_1_%28Marek_Szczepanek%29.jpg/320px-Columba_livia_1_%28Marek_Szczepanek%29.jpg" alt="Pigeon">
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Corvus_splendens_-_Kolkata_I_IMG_9647.jpg/320px-Corvus_splendens_-_Kolkata_I_IMG_9647.jpg" alt="Crow">
+
+    </div>
+
+    <a href="#about" class="btn">Back to Top</a>
+
+  </section>
+
+  <footer>
+
+    <p>&copy; 2025 My Birds Portfolio | Designed with ❤️</p>
+
+  </footer>
+
+  <script>
+
+    // Smooth Scroll Effect
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+      anchor.addEventListener("click", function(e) {
+
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+
+          behavior: "smooth"
+
+        });
+
+      });
+
+    });
+
+  </script>
+
+</body>
+
+</html>
